@@ -2,9 +2,8 @@ import React from "react";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { TrendingUp, BarChart, FileText, ArrowRight, Search, Loader2 } from "lucide-react";
 import axios from "axios";
-import { cn } from "@/lib/utils";
 
-const API_BASE = "http://localhost:5001/api";
+const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:5001/api/mining";
 
 const defaultChartData = [
   { name: '2020', success: 85, regret: 15 },

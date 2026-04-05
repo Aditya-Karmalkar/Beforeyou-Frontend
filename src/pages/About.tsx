@@ -1,4 +1,3 @@
-import React from "react";
 import { Quote, Eye, ShieldCheck, Heart } from "lucide-react";
 
 export default function About() {

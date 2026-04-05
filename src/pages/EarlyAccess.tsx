@@ -1,6 +1,5 @@
 import React from "react";
 import { CheckCircle2, Mail, ShieldCheck, Zap } from "lucide-react";
-import { cn } from "@/lib/utils";
 
 export default function EarlyAccess() {
   const [email, setEmail] = React.useState("");
